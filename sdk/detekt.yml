@@ -1,0 +1,30 @@
+comments:
+  UndocumentedPublicClass:
+    active: true
+    excludes: ['**/src/*Test/**']
+    ignoreAnnotated: []
+
+  UndocumentedPublicFunction:
+    active: true
+    excludes: ['**/src/*Test/**']
+    ignoreAnnotated: []
+
+  UndocumentedPublicProperty:
+    active: true
+    excludes: ['**/src/*Test/**']
+    ignoreAnnotated: []
+complexity:
+  LongParameterList:
+    active: true
+    functionThreshold: 8
+    constructorThreshold: 8
+    ignoreDefaultParameters: false
+    ignoreDataClasses: true
+
+naming:
+  FunctionNaming:
+    ignoreAnnotated: ['Composable']
+
+style:
+  MaxLineLength:
+    maxLineLength: 150

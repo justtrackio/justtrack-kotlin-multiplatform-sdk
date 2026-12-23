@@ -1,0 +1,36 @@
+[versions]
+compileSdk = "36"
+minSdk = "21"
+justtrackIosSdk = "8.0.0"
+xcode = "16.4"
+
+agp = "8.11.1"
+androidxActivity = "1.10.1"
+androidxTest = "1.7.0"
+# 1.10 raises the minSdk to 23.
+composeMultiplatform = "1.9.3"
+detekt = "1.23.8"
+justtrackAndroidSdk = "8.0.0"
+kotlin = "2.2.21"
+kotlinxCoroutines = "1.11.0"
+ktlint = "1.8.0"
+ktlintGradle = "14.2.0"
+
+[libraries]
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "androidxActivity" }
+androidx-test-core = { module = "androidx.test:core", version.ref = "androidxTest" }
+androidx-test-runner = { module = "androidx.test:runner", version.ref = "androidxTest" }
+justtrack-android-sdk = { module = "io.justtrack:justtrack-android-sdk", version.ref = "justtrackAndroidSdk" }
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin" }
+kotlinx-coroutines-core = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-core", version.ref = "kotlinxCoroutines" }
+kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinxCoroutines" }
+
+[plugins]
+android-application = { id = "com.android.application", version.ref = "agp" }
+android-kotlin-multiplatform-library = { id = "com.android.kotlin.multiplatform.library", version.ref = "agp" }
+compose-multiplatform = { id = "org.jetbrains.compose", version.ref = "composeMultiplatform" }
+detekt = { id = "io.gitlab.arturbosch.detekt", version.ref = "detekt" }
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+ktlint = { id = "org.jlleitschuh.gradle.ktlint", version.ref = "ktlintGradle" }

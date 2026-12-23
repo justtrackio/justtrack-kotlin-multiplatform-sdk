@@ -1,0 +1,7 @@
+language = Objective-C
+headers = JustTrackKmpShim-Swift.h
+# From ios/build-libraries.sh. cinterop puts both archives into the klib, and apps link them with the Kotlin framework.
+staticLibraries = libJustTrackKmpShim.a libJustTrackSDK.a
+# Dynamic Kotlin frameworks link @rpath/libswift_Concurrency.dylib, and apps built with Xcode 16 have no rpath to the
+# system's copy. It's a weak link, so the app would still start, but crash when the SDK starts a Swift Task.
+linkerOpts.ios = -rpath /usr/lib/swift

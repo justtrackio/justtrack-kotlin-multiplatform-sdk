@@ -1,0 +1,20 @@
+# Gradle and Kotlin
+.gradle/
+.kotlin/
+build/
+local.properties
+
+# Xcode
+xcuserdata/
+DerivedData/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
+
+# Local CodeGraph indexes
+.codegraph/
